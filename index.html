@@ -1418,7 +1418,7 @@ if (byId('rdSumLoan')) byId('rdSumLoan').textContent = c.isExt ? '₹0' : '₹' 
       state.lastReceipt = {  
         orderId: byId('gwOrderId') ? byId('gwOrderId').textContent : 'FB0000',  
         txnId: txn,  
-        payer: state.profile.name || 'Vishal Singh',  
+        payer: state.profile.name || '',  
         amount: '₹' + fmtIN(c.payable),  
         method: methodLabel,  
         date: nowStr  
